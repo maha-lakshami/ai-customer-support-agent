@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Customer Support Agent
 
-## Getting Started
+## Overview
 
-First, run the development server:
+This project is an AI-powered Customer Support Agent built with Next.js.
+
+The agent processes e-commerce refund requests by validating customer data against a predefined refund policy and generating approval or rejection decisions with reasoning logs.
+
+## Features
+
+* CRM database with 15 customer profiles
+* Refund policy validation
+* AI refund decision engine
+* Agent reasoning logs
+* Refund approval and rejection workflows
+* Admin dashboard
+* REST API endpoints
+* Real-time refund tracking
+
+## Tech Stack
+
+* Next.js
+* React
+* TypeScript
+* Tailwind CSS
+
+## Project Structure
+
+* CRM Customer Database
+* Refund Policy Engine
+* Agent Backend
+* Dashboard API
+* Admin Dashboard
+* Refund Request Interface
+
+## Refund Rules
+
+* Product must be delivered
+* Product must not be used
+* Digital subscriptions are not refundable
+* Valid Order ID required
+* Order must exist in CRM
+
+## API Endpoints
+
+### POST /api/refund
+
+Processes a refund request.
+
+### GET /api/dashboard
+
+Returns refund logs and dashboard data.
+
+## Running Locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+http://localhost:3000
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Agent Architecture
 
-## Learn More
+This project uses a raw function-calling architecture.
 
-To learn more about Next.js, take a look at the following resources:
+Workflow:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+1. Receive refund request
+2. Search CRM database
+3. Apply refund policy checks
+4. Generate reasoning logs
+5. Return approval or rejection result
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Author
 
-## Deploy on Vercel
+Mahalakshmi R K
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
